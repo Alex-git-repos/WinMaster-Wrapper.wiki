@@ -45,5 +45,4 @@ BasicFontClass(UINT nSz, LPCWSTR lpszFName) : pxSizing{ nSz }, lpszFontName{ lps
 BasicFontClass FontObject(nSz, lpszFName);
 ```
 ## See next
-- [text](url)
-- [text](url)
+- [Displaying the Main Window](https://github.com/Alex-git-repos/WinMaster-Wrapper/wiki/Displaying-the-Main-Window)
