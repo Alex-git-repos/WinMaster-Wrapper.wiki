@@ -18,6 +18,7 @@ MainWindowClass(HINSTANCE hInstance, LPCWSTR lpszReg, WNDPROC pWndProc) : hInsta
 ```
 The other window container classes share the following constructor, with their respective class names and classes filled in:
 ```cpp
+// Note: this is not supposed to be a lambda. The bracketed content is simply a representation of the "other" classes
 [class name](HINSTANCE hInstance, HWND hParent) : hInstanceHandle{ hInstance }, hParentHandle{ hParent }, lpszClassReg{ L"[class]" }, hWndHandle{ NULL } {
 	return;
 }
