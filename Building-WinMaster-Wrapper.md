@@ -15,7 +15,7 @@ To build WMW, start by obtaining the following prerequisites:
 6. Locate TestApp.exe, and open it to verify that there are no bugs (note that TestApp.exe does not use the lib file, just the initial headers, so it is not testing your library compilation).
 7. Move the .lib to your MSVC lib directory and the .h to the include directory.
 
-## Including the library
+## Linking the library
 Simply
 ```cpp
 #include <WinMaster Wrapper.h>
