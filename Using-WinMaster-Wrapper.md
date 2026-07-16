@@ -39,7 +39,7 @@ BasicFontClass(UINT nSz, LPCWSTR lpszFName) : pxSizing{ nSz }, lpszFontName{ lps
 }
 // Example use
 BasicFontClass FontObject(nSz, lpszFName);
-
+```
 ## See next
 - [text](url)
 - [text](url)
