@@ -6,7 +6,7 @@ To build WMW, start by obtaining the following prerequisites:
 
 ## Building the library
 1. Navigate to and open the source's .sln.
-2. Near the top toolbar, choose your desired version (release or debug) that suites your project type.
+2. Near the top toolbar, choose your desired version (release or debug) that suits your project type.
 3. On the top toolbar, hit "build" → "clean solution" to make sure the output directory is empty and ready.
 4. Make sure the architecture is set to x64 and hit "build" → "build solution".
 5. Once the build has finished, go back the root folder (the one with the .sln) in the windows explorer and navigate to "x64" → "[debug or release]".
