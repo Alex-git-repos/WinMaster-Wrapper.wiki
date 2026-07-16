@@ -26,6 +26,7 @@ Thus, you can construct a MainWindowClass object by writing:
 `
 MainWindowClass [name of object](hInstance, lpszReg, pWndProc);
 `
+
 Similarly, you can construct the other windows as such:
 `
 [class name] [name of object](hInstance, hParent);
