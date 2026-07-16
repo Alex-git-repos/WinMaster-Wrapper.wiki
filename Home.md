@@ -2,8 +2,8 @@
 
 ## Some useful articles:
 <bl>
-<li>[Building WinMaster Wrapper](google.com)</li>
-<li>[Using WinMaster Wrapper](google.com)</li>
+<li>[Building WinMaster Wrapper](https://google.com)</li>
+<li>[Using WinMaster Wrapper](https://google.com)</li>
 </bl>
 
 ### Have fun coding with WMW!
