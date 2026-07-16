@@ -19,4 +19,4 @@ ButtonWnd.DisplayWindow();
 Different class have different constructors, GenerateWindow()s, and internal variable retrieval functions. These will not be further detailed in the Wiki, so I suggest poking around in the source code.
 
 ## See Next
-- [Feedback & Contributions, + Potential New Features](https://github.com/Alex-git-repos/WinMaster-Wrapper/wiki/Feedback-&-Contributions,---Potential-New-Features)
+- [Feedback & Contributions, Potential New Features](https://github.com/Alex-git-repos/WinMaster-Wrapper/wiki/Feedback-&-Contributions,-Potential-New-Features)
