@@ -23,11 +23,14 @@ The other window container classes share the following constructor, with their r
 }
 ```
 Thus, you can construct a MainWindowClass object by writing:
+
 `
 MainWindowClass [name of object](hInstance, lpszReg, pWndProc);
 `
 
+
 Similarly, you can construct the other windows as such:
+
 `
 [class name] [name of object](hInstance, hParent);
 `
