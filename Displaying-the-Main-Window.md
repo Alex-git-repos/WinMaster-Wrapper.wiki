@@ -21,6 +21,7 @@ First, initialize the window container:
 This initializes a MainWnd object with you instance handle, your window class, and your window procedure.
 
 This next step is VERY important, and personally has caused me much trouble:
+
 ```cpp
 // Register the class
 MainWnd.RegisterClass();
@@ -28,6 +29,7 @@ MainWnd.RegisterClass();
 If you forget this step, window creation WILL fail and return a HWND of NULL.
 
 As seen in the full window-creation snippet, you should combine your dimensions and styles using this syntax:
+
 ```cpp
 ULONG64 nPos{MainWnd.CombinePosArgs(cpaUseDefault, cpaUseDefault, cpaUseDefault, cpaUseDefault)};
 ULONG64 nStyles{MainWnd.CombineStyleArgs(WS_OVERLAPPEDWINDOW, NULL);
@@ -35,6 +37,7 @@ ULONG64 nStyles{MainWnd.CombineStyleArgs(WS_OVERLAPPEDWINDOW, NULL);
 The point of CombinePosArgs() and CombineStyleArgs() are to bit-pack all of your arguments, minimizing overhead and simplifying the parameters for GenerateWindow(). The ```cpaUseDefault``` constexpr simply tells GenerateWindow() to use the WIN32 macro "CW_USEDEFAULT", so the internal CreateWindowEx call will use reasonable sizing option for the overlapped window. It is worth noting that CW_USEDEFAULT and thus cpaUseDefault are only valid for WS_OVERLAPPEDWINDOW style windows.
 
 Finally, call GenerateWindow() with your args, then display the window with DisplayWindow():
+
 ```cpp
 MainWnd.GenerateWindow(nStyles, nPos, L"Title", NULL, NULL);
 MainWnd.DisplayWindow(nCmdShow);
