@@ -1,5 +1,3 @@
-# Building WinMaster Wrapper
-
 ## Prerequisites
 To build WMW, start by obtaining the following prerequisites:
 - Visual Studio 2022 on an x64 system (This library is x64 only).
