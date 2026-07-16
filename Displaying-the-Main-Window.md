@@ -44,4 +44,4 @@ MainWnd.DisplayWindow(nCmdShow);
 ```
 
 ## See Next
-- [Using Child Window Classes](link)
+- [Using Child Window Classes](https://github.com/Alex-git-repos/WinMaster-Wrapper/wiki/Using-Child-Window-Classes)
